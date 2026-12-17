@@ -5,6 +5,6 @@ Guia do Nether, Botânico da Superfície, as bancadas deles e a Fornalhona 3x3x3
 O servidor oferece o `MestreDoCobre-java.zip` ao entrar; não precisa instalar nada.
 
 - `pacote/`: o mesmo conteúdo do zip, aberto
-- `*.bbmodel`: modelos das bancadas e da Fornalhona para o Blockbench
+- `*.bbmodel`: modelos das bancadas, da Fornalhona, dos enfeites dos baús e das molduras de metal para o Blockbench
 
 Projeto de fã, sem ligação com a Mojang ou a Microsoft.

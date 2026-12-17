@@ -87,6 +87,48 @@
      "type": "minecraft:model",
      "model": "mestre:block/bau_netherite_tampa"
     }
+   },
+   {
+    "when": "moldura_cobre",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_cobre"
+    }
+   },
+   {
+    "when": "moldura_ferro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_ferro"
+    }
+   },
+   {
+    "when": "moldura_ouro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_ouro"
+    }
+   },
+   {
+    "when": "moldura_esmeralda",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_esmeralda"
+    }
+   },
+   {
+    "when": "moldura_diamante",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_diamante"
+    }
+   },
+   {
+    "when": "moldura_netherite",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/moldura_netherite"
+    }
    }
   ],
   "fallback": {
