@@ -1,0 +1,11 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "apagada": "mestre:block/fornalhona_apagada",
+  "acesa": "mestre:block/fornalhona_acesa",
+  "lado": "mestre:block/fornalhona_lado",
+  "topo": "mestre:block/fornalhona_topo",
+  "particle": "minecraft:block/furnace_side"
+ },
+ "elements": []
+}

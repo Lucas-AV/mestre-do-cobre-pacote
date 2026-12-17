@@ -1,0 +1,1013 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "OR": [
+     {
+      "instrument": "harp|basedrum|snare|hat|bass|flute|bell|guitar|chime|xylophone|iron_xylophone|cow_bell|didgeridoo|bit|banjo|pling|wither_skeleton|piglin|custom_head|trumpet|trumpet_exposed|trumpet_oxidized|trumpet_weathered"
+     },
+     {
+      "powered": "true"
+     },
+     {
+      "instrument": "dragon",
+      "note": "24"
+     }
+    ]
+   },
+   "apply": {
+    "model": "minecraft:block/note_block"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "0",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/0"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "10",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/35"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "19",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/44"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "12",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/87"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "21",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/96"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "1",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/1"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "9",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/34"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "18",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/43"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "2",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/2"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "8",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/33"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "17",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/42"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "3",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/53"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "12",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/62"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "3",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/3"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "7",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/32"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "16",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/41"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "9",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/84"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "18",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/93"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "4",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/4"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "6",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/31"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "15",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/40"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "5",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/5"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "5",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/30"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "14",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/39"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "0",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/50"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "9",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/59"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "6",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/6"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "4",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/29"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "13",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/38"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "6",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/81"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "15",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/90"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "7",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/7"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "3",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/28"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "12",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/37"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "8",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/8"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "2",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/27"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "11",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/36"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "22",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/47"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "6",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/56"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "9",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/9"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "13",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/88"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "22",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/97"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "10",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/10"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "11",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/11"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "2",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/52"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "11",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/61"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "12",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/12"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "10",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/85"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "19",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/94"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "13",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/13"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "14",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/14"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "24",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/49"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "8",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/58"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "15",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/15"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "7",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/82"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "16",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/91"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "16",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/16"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "17",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/17"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "21",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/46"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "5",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/55"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "18",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/18"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "19",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/69"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "3",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/78"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "14",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/89"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "23",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/98"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "19",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/19"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "20",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/70"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "4",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/79"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "20",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/20"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "1",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/51"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "10",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/60"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "21",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/71"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "5",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/80"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "21",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/21"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "16",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/66"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "0",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/75"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "11",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/86"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "20",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/95"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "22",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/22"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "17",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/67"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "1",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/76"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "23",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/23"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "23",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/48"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "7",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/57"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "18",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/68"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "2",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/77"
+   }
+  },
+  {
+   "when": {
+    "instrument": "zombie",
+    "note": "24",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/24"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "13",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/63"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "22",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/72"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "8",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/83"
+   }
+  },
+  {
+   "when": {
+    "instrument": "dragon",
+    "note": "17",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/92"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "0",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/25"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "14",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/64"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "23",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/73"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "1",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/26"
+   }
+  },
+  {
+   "when": {
+    "instrument": "skeleton",
+    "note": "20",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/45"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "4",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/54"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "15",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/65"
+   }
+  },
+  {
+   "when": {
+    "instrument": "creeper",
+    "note": "24",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fornalhona/74"
+   }
+  }
+ ]
+}

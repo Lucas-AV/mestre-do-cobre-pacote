@@ -1,9 +1,10 @@
-# Mestre do Cobre (pacote de texturas)
+# Mestres e fornalhas (pacote de texturas)
 
-Visual do villager Mestre do Cobre e da Bancada de Cobre de um servidor de Minecraft entre amigos.
+Visual dos villagers e blocos próprios de um servidor de Minecraft entre amigos: Mestre do Cobre, Botânico dos Fungos,
+Guia do Nether, Botânico da Superfície, as bancadas deles e a Fornalhona 3x3x3.
 O servidor oferece o `MestreDoCobre-java.zip` ao entrar; não precisa instalar nada.
 
 - `pacote/`: o mesmo conteúdo do zip, aberto
-- `bancada.bbmodel`: modelo da bancada para o Blockbench
+- `*.bbmodel`: modelos das bancadas e da Fornalhona para o Blockbench
 
 Projeto de fã, sem ligação com a Mojang ou a Microsoft.

@@ -1,0 +1,46 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "apagada": "mestre:block/fornalhona_apagada",
+  "acesa": "mestre:block/fornalhona_acesa",
+  "lado": "mestre:block/fornalhona_lado",
+  "topo": "mestre:block/fornalhona_topo",
+  "particle": "minecraft:block/furnace_side"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.6667,
+      5.3333,
+      16.0,
+      10.6667
+     ],
+     "texture": "#apagada",
+     "cullface": "north"
+    },
+    "west": {
+     "uv": [
+      0.0,
+      5.3333,
+      5.3333,
+      10.6667
+     ],
+     "texture": "#lado",
+     "cullface": "west"
+    }
+   }
+  }
+ ]
+}
