@@ -1,0 +1,291 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "bau_cobre",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_cobre"
+      }
+     ]
+    }
+   },
+   {
+    "when": "bau_ferro",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_ferro"
+      }
+     ]
+    }
+   },
+   {
+    "when": "bau_ouro",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_ouro"
+      }
+     ]
+    }
+   },
+   {
+    "when": "bau_esmeralda",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_esmeralda"
+      }
+     ]
+    }
+   },
+   {
+    "when": "bau_diamante",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_diamante"
+      }
+     ]
+    }
+   },
+   {
+    "when": "bau_netherite",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "cases": [
+        {
+         "model": {
+          "type": "minecraft:special",
+          "base": "minecraft:item/chest",
+          "model": {
+           "type": "minecraft:chest",
+           "texture": "minecraft:christmas"
+          }
+         },
+         "when": [
+          "12-24",
+          "12-25",
+          "12-26"
+         ]
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/chest",
+        "model": {
+         "type": "minecraft:chest",
+         "texture": "minecraft:normal"
+        }
+       },
+       "pattern": "MM-dd",
+       "property": "minecraft:local_time"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "mestre:item/bau_netherite"
+      }
+     ]
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:select",
+   "cases": [
+    {
+     "model": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/chest",
+      "model": {
+       "type": "minecraft:chest",
+       "texture": "minecraft:christmas"
+      }
+     },
+     "when": [
+      "12-24",
+      "12-25",
+      "12-26"
+     ]
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:special",
+    "base": "minecraft:item/chest",
+    "model": {
+     "type": "minecraft:chest",
+     "texture": "minecraft:normal"
+    }
+   },
+   "pattern": "MM-dd",
+   "property": "minecraft:local_time"
+  }
+ }
+}

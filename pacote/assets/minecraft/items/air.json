@@ -1,0 +1,97 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "bau_cobre_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_base"
+    }
+   },
+   {
+    "when": "bau_cobre_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_tampa"
+    }
+   },
+   {
+    "when": "bau_ferro_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_base"
+    }
+   },
+   {
+    "when": "bau_ferro_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_tampa"
+    }
+   },
+   {
+    "when": "bau_ouro_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_base"
+    }
+   },
+   {
+    "when": "bau_ouro_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_tampa"
+    }
+   },
+   {
+    "when": "bau_esmeralda_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_base"
+    }
+   },
+   {
+    "when": "bau_esmeralda_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_tampa"
+    }
+   },
+   {
+    "when": "bau_diamante_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_base"
+    }
+   },
+   {
+    "when": "bau_diamante_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_tampa"
+    }
+   },
+   {
+    "when": "bau_netherite_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_base"
+    }
+   },
+   {
+    "when": "bau_netherite_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_tampa"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/air"
+  }
+ }
+}
