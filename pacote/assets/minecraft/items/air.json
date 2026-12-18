@@ -19,6 +19,34 @@
     }
    },
    {
+    "when": "bau_cobre_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_esq_base"
+    }
+   },
+   {
+    "when": "bau_cobre_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_cobre_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_dir_base"
+    }
+   },
+   {
+    "when": "bau_cobre_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_cobre_dir_tampa"
+    }
+   },
+   {
     "when": "bau_ferro_base",
     "model": {
      "type": "minecraft:model",
@@ -30,6 +58,34 @@
     "model": {
      "type": "minecraft:model",
      "model": "mestre:block/bau_ferro_tampa"
+    }
+   },
+   {
+    "when": "bau_ferro_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_esq_base"
+    }
+   },
+   {
+    "when": "bau_ferro_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_ferro_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_dir_base"
+    }
+   },
+   {
+    "when": "bau_ferro_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ferro_dir_tampa"
     }
    },
    {
@@ -47,6 +103,34 @@
     }
    },
    {
+    "when": "bau_ouro_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_esq_base"
+    }
+   },
+   {
+    "when": "bau_ouro_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_ouro_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_dir_base"
+    }
+   },
+   {
+    "when": "bau_ouro_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_ouro_dir_tampa"
+    }
+   },
+   {
     "when": "bau_esmeralda_base",
     "model": {
      "type": "minecraft:model",
@@ -58,6 +142,34 @@
     "model": {
      "type": "minecraft:model",
      "model": "mestre:block/bau_esmeralda_tampa"
+    }
+   },
+   {
+    "when": "bau_esmeralda_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_esq_base"
+    }
+   },
+   {
+    "when": "bau_esmeralda_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_esmeralda_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_dir_base"
+    }
+   },
+   {
+    "when": "bau_esmeralda_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_esmeralda_dir_tampa"
     }
    },
    {
@@ -75,6 +187,34 @@
     }
    },
    {
+    "when": "bau_diamante_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_esq_base"
+    }
+   },
+   {
+    "when": "bau_diamante_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_diamante_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_dir_base"
+    }
+   },
+   {
+    "when": "bau_diamante_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_diamante_dir_tampa"
+    }
+   },
+   {
     "when": "bau_netherite_base",
     "model": {
      "type": "minecraft:model",
@@ -86,6 +226,34 @@
     "model": {
      "type": "minecraft:model",
      "model": "mestre:block/bau_netherite_tampa"
+    }
+   },
+   {
+    "when": "bau_netherite_esq_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_esq_base"
+    }
+   },
+   {
+    "when": "bau_netherite_esq_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_esq_tampa"
+    }
+   },
+   {
+    "when": "bau_netherite_dir_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_dir_base"
+    }
+   },
+   {
+    "when": "bau_netherite_dir_tampa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/bau_netherite_dir_tampa"
     }
    },
    {
