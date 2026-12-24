@@ -1,0 +1,181 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "peixe_lambari",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_lambari"
+    }
+   },
+   {
+    "when": "peixe_tilapia",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_tilapia"
+    }
+   },
+   {
+    "when": "peixe_dourado",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_dourado"
+    }
+   },
+   {
+    "when": "peixe_pirarucu",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_pirarucu"
+    }
+   },
+   {
+    "when": "peixe_traira",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_traira"
+    }
+   },
+   {
+    "when": "peixe_bagre",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_bagre"
+    }
+   },
+   {
+    "when": "peixe_enguia",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_enguia"
+    }
+   },
+   {
+    "when": "peixe_peixe_bruxa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_peixe_bruxa"
+    }
+   },
+   {
+    "when": "peixe_carpa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_carpa"
+    }
+   },
+   {
+    "when": "peixe_truta",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_truta"
+    }
+   },
+   {
+    "when": "peixe_tucunare",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_tucunare"
+    }
+   },
+   {
+    "when": "peixe_carpa_ouro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_carpa_ouro"
+    }
+   },
+   {
+    "when": "peixe_sardinha",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_sardinha"
+    }
+   },
+   {
+    "when": "peixe_robalo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_robalo"
+    }
+   },
+   {
+    "when": "peixe_espada",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_espada"
+    }
+   },
+   {
+    "when": "peixe_marlim",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_marlim"
+    }
+   },
+   {
+    "when": "peixe_arenque",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_arenque"
+    }
+   },
+   {
+    "when": "peixe_bacalhau",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_bacalhau"
+    }
+   },
+   {
+    "when": "peixe_linguado",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_linguado"
+    }
+   },
+   {
+    "when": "peixe_peixe_lua",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_peixe_lua"
+    }
+   },
+   {
+    "when": "peixe_peixe_cego",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_peixe_cego"
+    }
+   },
+   {
+    "when": "peixe_piaba_palida",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_piaba_palida"
+    }
+   },
+   {
+    "when": "peixe_lanterna",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_lanterna"
+    }
+   },
+   {
+    "when": "peixe_celacanto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/peixe_celacanto"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/cod"
+  }
+ }
+}

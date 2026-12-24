@@ -80,6 +80,13 @@
      "type": "minecraft:model",
      "model": "mestre:item/cru_bolo"
     }
+   },
+   {
+    "when": "cru_moqueca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_moqueca"
+    }
    }
   ],
   "fallback": {

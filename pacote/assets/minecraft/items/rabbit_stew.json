@@ -17,6 +17,13 @@
      "type": "minecraft:model",
      "model": "mestre:item/prato_canja"
     }
+   },
+   {
+    "when": "prato_moqueca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/prato_moqueca"
+    }
    }
   ],
   "fallback": {
