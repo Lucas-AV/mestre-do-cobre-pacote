@@ -99,6 +99,13 @@
       }
      ]
     }
+   },
+   {
+    "when": "fogao",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/fogao_apagado"
+    }
    }
   ],
   "fallback": {

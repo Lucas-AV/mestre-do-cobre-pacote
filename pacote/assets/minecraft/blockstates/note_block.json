@@ -227,54 +227,6 @@
      },
      {
       "instrument": "custom_head",
-      "note": "3"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "4"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "5"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "6"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "7"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "8"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "9"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "10"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "11"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "12"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "13"
-     },
-     {
-      "instrument": "custom_head",
-      "note": "14"
-     },
-     {
-      "instrument": "custom_head",
       "note": "15"
      },
      {
@@ -1307,6 +1259,135 @@
    },
    "apply": {
     "model": "mestre:block/fornalhona/74"
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "3",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/bancada_de_cozinha"
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "4",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/bancada_de_cozinha",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "5",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/bancada_de_cozinha",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "6",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/bancada_de_cozinha",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "7",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_apagado"
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "8",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_apagado",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "9",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_apagado",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "10",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_apagado",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "11",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_aceso"
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "12",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_aceso",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "13",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_aceso",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "instrument": "custom_head",
+    "note": "14",
+    "powered": "false"
+   },
+   "apply": {
+    "model": "mestre:block/fogao_aceso",
+    "y": 270
    }
   }
  ]

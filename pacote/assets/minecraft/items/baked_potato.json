@@ -1,0 +1,20 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "prato_batata_frita",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/prato_batata_frita"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/baked_potato"
+  }
+ }
+}

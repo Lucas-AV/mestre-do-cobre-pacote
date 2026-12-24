@@ -1,0 +1,27 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "prato_pure",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/prato_pure"
+    }
+   },
+   {
+    "when": "prato_risoto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/prato_risoto"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/mushroom_stew"
+  }
+ }
+}

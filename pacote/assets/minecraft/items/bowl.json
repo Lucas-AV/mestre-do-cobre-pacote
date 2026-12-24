@@ -1,0 +1,90 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "cru_geleia",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_geleia"
+    }
+   },
+   {
+    "when": "cru_pao_com_ovo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_pao_com_ovo"
+    }
+   },
+   {
+    "when": "cru_batata_frita",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_batata_frita"
+    }
+   },
+   {
+    "when": "cru_espetinho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_espetinho"
+    }
+   },
+   {
+    "when": "cru_pure",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_pure"
+    }
+   },
+   {
+    "when": "cru_torta",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_torta"
+    }
+   },
+   {
+    "when": "cru_peixe",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_peixe"
+    }
+   },
+   {
+    "when": "cru_risoto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_risoto"
+    }
+   },
+   {
+    "when": "cru_caldo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_caldo"
+    }
+   },
+   {
+    "when": "cru_canja",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_canja"
+    }
+   },
+   {
+    "when": "cru_bolo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/cru_bolo"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/bowl"
+  }
+ }
+}
