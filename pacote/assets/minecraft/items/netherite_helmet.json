@@ -31,6 +31,41 @@
      "type": "minecraft:model",
      "model": "mestre:item/chefe_brasas"
     }
+   },
+   {
+    "when": "chefe_espantalho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/chefe_espantalho"
+    }
+   },
+   {
+    "when": "chefe_gosma",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/chefe_gosma"
+    }
+   },
+   {
+    "when": "chefe_gelo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/chefe_gelo"
+    }
+   },
+   {
+    "when": "chefe_farao",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/chefe_farao"
+    }
+   },
+   {
+    "when": "chefe_arauto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/chefe_arauto"
+    }
    }
   ],
   "fallback": {

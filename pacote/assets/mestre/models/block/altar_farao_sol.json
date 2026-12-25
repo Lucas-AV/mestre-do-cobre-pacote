@@ -1,0 +1,146 @@
+{
+ "textures": {
+  "t0": "minecraft:block/gold_block",
+  "t1": "minecraft:block/ochre_froglight_side",
+  "particle": "mestre:block/altar_farao"
+ },
+ "elements": [
+  {
+   "from": [
+    3.531,
+    3.531,
+    7.308
+   ],
+   "to": [
+    12.469,
+    12.469,
+    8.692
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t0"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t0"
+    },
+    "west": {
+     "uv": [
+      7,
+      0,
+      9.4,
+      16
+     ],
+     "texture": "#t0"
+    },
+    "east": {
+     "uv": [
+      7,
+      0,
+      9.4,
+      16
+     ],
+     "texture": "#t0"
+    },
+    "up": {
+     "uv": [
+      0,
+      7,
+      16,
+      9.4
+     ],
+     "texture": "#t0"
+    },
+    "down": {
+     "uv": [
+      0,
+      7,
+      16,
+      9.4
+     ],
+     "texture": "#t0"
+    }
+   }
+  },
+  {
+   "from": [
+    5.189,
+    5.189,
+    6.967
+   ],
+   "to": [
+    10.811,
+    10.811,
+    9.033
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t1"
+    }
+   },
+   "light_emission": 15
+  }
+ ]
+}

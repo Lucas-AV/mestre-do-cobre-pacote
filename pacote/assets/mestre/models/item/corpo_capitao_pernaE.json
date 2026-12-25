@@ -1,0 +1,82 @@
+{
+ "textures": {
+  "t": "mestre:item/corpo_capitao",
+  "particle": "mestre:item/corpo_capitao"
+ },
+ "elements": [
+  {
+   "from": [
+    3.44,
+    -3.06,
+    3.94
+   ],
+   "to": [
+    12.56,
+    9.06,
+    13.06
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      14.0625,
+      3.375,
+      14.625,
+      4.125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      14.0625,
+      3.375,
+      14.625,
+      4.125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      14.0625,
+      3.375,
+      14.625,
+      4.125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      14.0625,
+      3.375,
+      14.625,
+      4.125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      11.1875,
+      4.25,
+      11.75,
+      4.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      11.1875,
+      4.25,
+      11.75,
+      4.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "textures": {
+  "t": "mestre:item/corpo_capitao",
+  "particle": "mestre:item/corpo_capitao"
+ },
+ "elements": [
+  {
+   "from": [
+    3.0,
+    -6.0,
+    2.5
+   ],
+   "to": [
+    13.0,
+    7.0,
+    13.5
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      8.5625,
+      3.375,
+      9.25,
+      4.1875
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      8.5625,
+      3.375,
+      9.25,
+      4.1875
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "north": {
+     "uv": [
+      9.25,
+      3.375,
+      9.875,
+      4.1875
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      9.25,
+      3.375,
+      9.875,
+      4.1875
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      2.25,
+      4.25,
+      2.875,
+      4.9375
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      2.25,
+      4.25,
+      2.875,
+      4.9375
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    }
+   }
+  },
+  {
+   "from": [
+    3.78,
+    -9.62,
+    3.58
+   ],
+   "to": [
+    12.22,
+    -3.58,
+    12.42
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      13.375,
+      4.25,
+      13.875,
+      4.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      13.375,
+      4.25,
+      13.875,
+      4.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      5.4375,
+      5.4375,
+      6.0,
+      5.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      5.4375,
+      5.4375,
+      6.0,
+      5.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "north": {
+     "uv": [
+      6.0,
+      5.4375,
+      6.5,
+      5.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      6.0,
+      5.4375,
+      6.5,
+      5.8125
+     ],
+     "texture": "#t",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

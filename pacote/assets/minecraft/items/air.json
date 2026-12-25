@@ -297,6 +297,2596 @@
      "type": "minecraft:model",
      "model": "mestre:block/moldura_netherite"
     }
+   },
+   {
+    "when": "corpo_rainha_torax",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_torax",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_presaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_presaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_presaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_presaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_abdomen",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_abdomen",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna0D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna0D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela0D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela0D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna0E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna0E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela0E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela0E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna1D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna1D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela1D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela1D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna1E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna1E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela1E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela1E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna2D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna2D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela2D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela2D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna2E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna2E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela2E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela2E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna3D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna3D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela3D",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela3D",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_perna3E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_perna3E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_rainha_canela3E",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_rainha_canela3E",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_pernaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_pernaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_canelaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_canelaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_peD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_peD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_pernaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_pernaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_canelaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_canelaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_mastro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_mastro",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_ancora",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_ancora",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_capitao_pinca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_capitao_pinca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_pernaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_pernaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_canelaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_canelaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_peD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_peD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_pernaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_pernaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_canelaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_canelaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_peE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_peE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_ruina",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_ruina",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_colosso_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_colosso_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_manto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_manto",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_espada",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_espada",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_maoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_maoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_brasas_dedosE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_brasas_dedosE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_pernaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_pernaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_canelaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_canelaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_peD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_peD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_pernaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_pernaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_canelaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_canelaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_peE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_peE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_manto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_manto",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_foice",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_foice",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_maoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_maoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_espantalho_dedosE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_espantalho_dedosE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_base",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_base",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_meio",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_meio",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_topo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_topo",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gosma_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gosma_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_saia",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_saia",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_leque",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_leque",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_manto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_manto",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_cajado",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_cajado",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_maoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_maoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_gelo_dedosE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_gelo_dedosE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_pernaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_pernaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_canelaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_canelaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_peD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_peD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_pernaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_pernaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_canelaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_canelaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_peE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_peE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_manto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_manto",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_cajado",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_cajado",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_farao_maoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_farao_maoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_farrapos",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_farrapos",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_tronco",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_cabeca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_halo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_halo",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_asaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_asaD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_asaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_asaE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_bracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_bracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_antebracoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_antebracoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_maoD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_maoD",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_lanca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_lanca",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_bracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_bracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_antebracoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_antebracoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_maoE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_maoE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "corpo_arauto_dedosE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/corpo_arauto_dedosE",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 0,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "when": "altar_rainha",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_rainha"
+    }
+   },
+   {
+    "when": "altar_rainha_casulo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_rainha_casulo"
+    }
+   },
+   {
+    "when": "altar_capitao",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_capitao"
+    }
+   },
+   {
+    "when": "altar_capitao_ancora",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_capitao_ancora"
+    }
+   },
+   {
+    "when": "altar_colosso",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_colosso"
+    }
+   },
+   {
+    "when": "altar_colosso_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_colosso_cabeca"
+    }
+   },
+   {
+    "when": "altar_colosso_coroa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_colosso_coroa"
+    }
+   },
+   {
+    "when": "altar_brasas",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_brasas"
+    }
+   },
+   {
+    "when": "altar_brasas_espada",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_brasas_espada"
+    }
+   },
+   {
+    "when": "altar_espantalho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_espantalho"
+    }
+   },
+   {
+    "when": "altar_espantalho_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_espantalho_cabeca"
+    }
+   },
+   {
+    "when": "altar_gosma",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gosma"
+    }
+   },
+   {
+    "when": "altar_gosma_slime",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gosma_slime"
+    }
+   },
+   {
+    "when": "altar_gosma_coroa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gosma_coroa"
+    }
+   },
+   {
+    "when": "altar_gelo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gelo"
+    }
+   },
+   {
+    "when": "altar_gelo_leque",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gelo_leque"
+    }
+   },
+   {
+    "when": "altar_gelo_cabeca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_gelo_cabeca"
+    }
+   },
+   {
+    "when": "altar_farao",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_farao"
+    }
+   },
+   {
+    "when": "altar_farao_sol",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_farao_sol"
+    }
+   },
+   {
+    "when": "altar_farao_escaravelho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_farao_escaravelho"
+    }
+   },
+   {
+    "when": "altar_farao_asaE",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_farao_asaE"
+    }
+   },
+   {
+    "when": "altar_farao_asaD",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_farao_asaD"
+    }
+   },
+   {
+    "when": "altar_arauto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_arauto"
+    }
+   },
+   {
+    "when": "altar_arauto_anel",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_arauto_anel"
+    }
+   },
+   {
+    "when": "altar_arauto_olho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_arauto_olho"
+    }
+   },
+   {
+    "when": "altar_arauto_pedras",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:block/altar_arauto_pedras"
+    }
+   },
+   {
+    "when": "pedaco_abobora",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_abobora"
+    }
+   },
+   {
+    "when": "pedaco_abobora2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_abobora2"
+    }
+   },
+   {
+    "when": "pedaco_aco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_aco"
+    }
+   },
+   {
+    "when": "pedaco_aco2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_aco2"
+    }
+   },
+   {
+    "when": "pedaco_alga",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_alga"
+    }
+   },
+   {
+    "when": "pedaco_alma",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_alma"
+    }
+   },
+   {
+    "when": "pedaco_ambar",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ambar"
+    }
+   },
+   {
+    "when": "pedaco_anil",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_anil"
+    }
+   },
+   {
+    "when": "pedaco_anil2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_anil2"
+    }
+   },
+   {
+    "when": "pedaco_arenito",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_arenito"
+    }
+   },
+   {
+    "when": "pedaco_arenito2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_arenito2"
+    }
+   },
+   {
+    "when": "pedaco_brasa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_brasa"
+    }
+   },
+   {
+    "when": "pedaco_bronze",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_bronze"
+    }
+   },
+   {
+    "when": "pedaco_bronze2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_bronze2"
+    }
+   },
+   {
+    "when": "pedaco_carvao",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_carvao"
+    }
+   },
+   {
+    "when": "pedaco_carvao2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_carvao2"
+    }
+   },
+   {
+    "when": "pedaco_casaco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_casaco"
+    }
+   },
+   {
+    "when": "pedaco_casaco2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_casaco2"
+    }
+   },
+   {
+    "when": "pedaco_casco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_casco"
+    }
+   },
+   {
+    "when": "pedaco_casco2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_casco2"
+    }
+   },
+   {
+    "when": "pedaco_chama",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_chama"
+    }
+   },
+   {
+    "when": "pedaco_chapeu",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_chapeu"
+    }
+   },
+   {
+    "when": "pedaco_cinza",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_cinza"
+    }
+   },
+   {
+    "when": "pedaco_coral",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_coral"
+    }
+   },
+   {
+    "when": "pedaco_craca",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_craca"
+    }
+   },
+   {
+    "when": "pedaco_cristal",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_cristal"
+    }
+   },
+   {
+    "when": "pedaco_dente",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_dente"
+    }
+   },
+   {
+    "when": "pedaco_escarlate",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_escarlate"
+    }
+   },
+   {
+    "when": "pedaco_estrela",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_estrela"
+    }
+   },
+   {
+    "when": "pedaco_faixa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_faixa"
+    }
+   },
+   {
+    "when": "pedaco_faixa2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_faixa2"
+    }
+   },
+   {
+    "when": "pedaco_ferro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ferro"
+    }
+   },
+   {
+    "when": "pedaco_ferro2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ferro2"
+    }
+   },
+   {
+    "when": "pedaco_ferrugem",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ferrugem"
+    }
+   },
+   {
+    "when": "pedaco_fim",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_fim"
+    }
+   },
+   {
+    "when": "pedaco_fogo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_fogo"
+    }
+   },
+   {
+    "when": "pedaco_folha",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_folha"
+    }
+   },
+   {
+    "when": "pedaco_forro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_forro"
+    }
+   },
+   {
+    "when": "pedaco_garra",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_garra"
+    }
+   },
+   {
+    "when": "pedaco_garra2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_garra2"
+    }
+   },
+   {
+    "when": "pedaco_gelo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gelo"
+    }
+   },
+   {
+    "when": "pedaco_gelo2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gelo2"
+    }
+   },
+   {
+    "when": "pedaco_gelo3",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gelo3"
+    }
+   },
+   {
+    "when": "pedaco_gosma",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gosma"
+    }
+   },
+   {
+    "when": "pedaco_gosma2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gosma2"
+    }
+   },
+   {
+    "when": "pedaco_gosma3",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gosma3"
+    }
+   },
+   {
+    "when": "pedaco_gosma4",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_gosma4"
+    }
+   },
+   {
+    "when": "pedaco_jade",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_jade"
+    }
+   },
+   {
+    "when": "pedaco_lapis",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_lapis"
+    }
+   },
+   {
+    "when": "pedaco_lapis2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_lapis2"
+    }
+   },
+   {
+    "when": "pedaco_lilas",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_lilas"
+    }
+   },
+   {
+    "when": "pedaco_luz",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_luz"
+    }
+   },
+   {
+    "when": "pedaco_magenta",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_magenta"
+    }
+   },
+   {
+    "when": "pedaco_manto",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_manto"
+    }
+   },
+   {
+    "when": "pedaco_manto2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_manto2"
+    }
+   },
+   {
+    "when": "pedaco_musgo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_musgo"
+    }
+   },
+   {
+    "when": "pedaco_musgo2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_musgo2"
+    }
+   },
+   {
+    "when": "pedaco_neve",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_neve"
+    }
+   },
+   {
+    "when": "pedaco_nucleo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_nucleo"
+    }
+   },
+   {
+    "when": "pedaco_olho",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_olho"
+    }
+   },
+   {
+    "when": "pedaco_osso",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_osso"
+    }
+   },
+   {
+    "when": "pedaco_osso2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_osso2"
+    }
+   },
+   {
+    "when": "pedaco_ouro",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ouro"
+    }
+   },
+   {
+    "when": "pedaco_ouro2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ouro2"
+    }
+   },
+   {
+    "when": "pedaco_ovo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_ovo"
+    }
+   },
+   {
+    "when": "pedaco_palha",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_palha"
+    }
+   },
+   {
+    "when": "pedaco_palha2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_palha2"
+    }
+   },
+   {
+    "when": "pedaco_palida",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_palida"
+    }
+   },
+   {
+    "when": "pedaco_pele",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_pele"
+    }
+   },
+   {
+    "when": "pedaco_pele2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_pele2"
+    }
+   },
+   {
+    "when": "pedaco_pena",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_pena"
+    }
+   },
+   {
+    "when": "pedaco_prata",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_prata"
+    }
+   },
+   {
+    "when": "pedaco_presa",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_presa"
+    }
+   },
+   {
+    "when": "pedaco_quitina",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_quitina"
+    }
+   },
+   {
+    "when": "pedaco_quitina2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_quitina2"
+    }
+   },
+   {
+    "when": "pedaco_quitina3",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_quitina3"
+    }
+   },
+   {
+    "when": "pedaco_remendo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_remendo"
+    }
+   },
+   {
+    "when": "pedaco_rocha",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_rocha"
+    }
+   },
+   {
+    "when": "pedaco_rocha2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_rocha2"
+    }
+   },
+   {
+    "when": "pedaco_rocha3",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_rocha3"
+    }
+   },
+   {
+    "when": "pedaco_roxo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_roxo"
+    }
+   },
+   {
+    "when": "pedaco_rubi",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_rubi"
+    }
+   },
+   {
+    "when": "pedaco_sombra",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_sombra"
+    }
+   },
+   {
+    "when": "pedaco_teia",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_teia"
+    }
+   },
+   {
+    "when": "pedaco_trapo",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_trapo"
+    }
+   },
+   {
+    "when": "pedaco_trapo2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_trapo2"
+    }
+   },
+   {
+    "when": "pedaco_tronco",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_tronco"
+    }
+   },
+   {
+    "when": "pedaco_vazio",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_vazio"
+    }
+   },
+   {
+    "when": "pedaco_vazio2",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_vazio2"
+    }
+   },
+   {
+    "when": "pedaco_vazio3",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_vazio3"
+    }
+   },
+   {
+    "when": "pedaco_vela",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_vela"
+    }
+   },
+   {
+    "when": "pedaco_veneno",
+    "model": {
+     "type": "minecraft:model",
+     "model": "mestre:item/pedaco_veneno"
+    }
    }
   ],
   "fallback": {
