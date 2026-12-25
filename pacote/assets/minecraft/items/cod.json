@@ -7,169 +7,721 @@
    {
     "when": "peixe_lambari",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_lambari"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_lambari"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_lambari"
+     }
     }
    },
    {
     "when": "peixe_tilapia",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_tilapia"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_tilapia"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_tilapia"
+     }
+    }
+   },
+   {
+    "when": "peixe_piau",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_piau"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_piau"
+     }
     }
    },
    {
     "when": "peixe_dourado",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_dourado"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_dourado"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_dourado"
+     }
+    }
+   },
+   {
+    "when": "peixe_pintado",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_pintado"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_pintado"
+     }
     }
    },
    {
     "when": "peixe_pirarucu",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_pirarucu"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_pirarucu"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_pirarucu"
+     }
     }
    },
    {
     "when": "peixe_traira",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_traira"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_traira"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_traira"
+     }
     }
    },
    {
     "when": "peixe_bagre",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_bagre"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_bagre"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_bagre"
+     }
+    }
+   },
+   {
+    "when": "peixe_acara",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_acara"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_acara"
+     }
     }
    },
    {
     "when": "peixe_enguia",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_enguia"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_enguia"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_enguia"
+     }
+    }
+   },
+   {
+    "when": "peixe_poraque",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_poraque"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_poraque"
+     }
     }
    },
    {
     "when": "peixe_peixe_bruxa",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_peixe_bruxa"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_peixe_bruxa"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_peixe_bruxa"
+     }
     }
    },
    {
     "when": "peixe_carpa",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_carpa"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_carpa"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_carpa"
+     }
     }
    },
    {
     "when": "peixe_truta",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_truta"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_truta"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_truta"
+     }
+    }
+   },
+   {
+    "when": "peixe_perca",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_perca"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_perca"
+     }
     }
    },
    {
     "when": "peixe_tucunare",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_tucunare"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_tucunare"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_tucunare"
+     }
+    }
+   },
+   {
+    "when": "peixe_lucio",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_lucio"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_lucio"
+     }
     }
    },
    {
     "when": "peixe_carpa_ouro",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_carpa_ouro"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_carpa_ouro"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_carpa_ouro"
+     }
     }
    },
    {
     "when": "peixe_sardinha",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_sardinha"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_sardinha"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_sardinha"
+     }
     }
    },
    {
     "when": "peixe_robalo",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_robalo"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_robalo"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_robalo"
+     }
+    }
+   },
+   {
+    "when": "peixe_tainha",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_tainha"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_tainha"
+     }
     }
    },
    {
     "when": "peixe_espada",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_espada"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_espada"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_espada"
+     }
+    }
+   },
+   {
+    "when": "peixe_arraia",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_arraia"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_arraia"
+     }
     }
    },
    {
     "when": "peixe_marlim",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_marlim"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_marlim"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_marlim"
+     }
     }
    },
    {
     "when": "peixe_arenque",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_arenque"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_arenque"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_arenque"
+     }
     }
    },
    {
     "when": "peixe_bacalhau",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_bacalhau"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_bacalhau"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_bacalhau"
+     }
+    }
+   },
+   {
+    "when": "peixe_cavalinha",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_cavalinha"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_cavalinha"
+     }
     }
    },
    {
     "when": "peixe_linguado",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_linguado"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_linguado"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_linguado"
+     }
+    }
+   },
+   {
+    "when": "peixe_peixe_lobo",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_peixe_lobo"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_peixe_lobo"
+     }
     }
    },
    {
     "when": "peixe_peixe_lua",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_peixe_lua"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_peixe_lua"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_peixe_lua"
+     }
     }
    },
    {
     "when": "peixe_peixe_cego",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_peixe_cego"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_peixe_cego"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_peixe_cego"
+     }
     }
    },
    {
     "when": "peixe_piaba_palida",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_piaba_palida"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_piaba_palida"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_piaba_palida"
+     }
+    }
+   },
+   {
+    "when": "peixe_bagre_cego",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_bagre_cego"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_bagre_cego"
+     }
     }
    },
    {
     "when": "peixe_lanterna",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_lanterna"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_lanterna"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_lanterna"
+     }
+    }
+   },
+   {
+    "when": "peixe_peixe_dragao",
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_peixe_dragao"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_peixe_dragao"
+     }
     }
    },
    {
     "when": "peixe_celacanto",
     "model": {
-     "type": "minecraft:model",
-     "model": "mestre:item/peixe_celacanto"
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": "gui",
+       "model": {
+        "type": "minecraft:model",
+        "model": "mestre:item/peixe_celacanto"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "mestre:item/peixe3d_celacanto"
+     }
     }
    }
   ],

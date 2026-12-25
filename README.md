@@ -1,7 +1,7 @@
 # Mestres e fornalhas (pacote de texturas)
 
 Visual dos villagers e blocos próprios de um servidor de Minecraft entre amigos: Mestre do Cobre, Botânico dos Fungos,
-Guia do Nether, Botânico da Superfície, as bancadas deles, a Fornalhona 3x3x3, a cozinha (bancada e fogão), 18 pratos e 24 peixes.
+Guia do Nether, Botânico da Superfície, as bancadas deles, a Fornalhona 3x3x3, a cozinha (bancada e fogão), 18 pratos e 36 peixes com modelo 3D.
 O servidor oferece o `MestreDoCobre-java.zip` ao entrar; não precisa instalar nada.
 
 - `pacote/`: o mesmo conteúdo do zip, aberto
